@@ -1,0 +1,57 @@
+{
+  // ============================================================
+  // 室友汇 · VSCode 调试配置
+  // 使用方法：
+  //   1. 安装扩展：Extension Pack for Java（后端调试必需）
+  //      —— 市场搜索 "Extension Pack for Java"（redhat.java + vscjava.vscode-java-debug）
+  //   2. 按 F5 或点击左侧「运行和调试」选择配置
+  //   3. 常用配置：
+  //      - "全部启动: 后端 + 前端"       一键起前后端
+  //      - "Backend: Spring Boot (调试)"  后端断点调试（端口 8080）
+  //      - "Frontend: Vite Dev Server"    仅起前端（端口 5173）
+  //      - "Frontend: Chrome 调试页面"    自动拉起 Vite 并打开 Chrome，可在 .vue 中打断点
+  //   4. 数据库与 Redis 需先启动（见 README）
+  // 注意：后端调试依赖 JDK 17，路径在 .vscode/settings.json 中配置
+  // ============================================================
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Backend: Spring Boot (调试)",
+      "request": "launch",
+      "mainClass": "com.roommate.RoommateApplication",
+      "projectName": "roommate-backend",
+      "cwd": "${workspaceFolder}/backend",
+      "env": {
+        // 与 application.yml 保持一致；如需覆盖数据库/Redis 配置可在此追加
+      },
+      "console": "internalConsole",
+      "vmArgs": "-Dfile.encoding=UTF-8"
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Frontend: Vite Dev Server",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "${workspaceFolder}/frontend",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "type": "pwa-chrome",
+      "request": "launch",
+      "name": "Frontend: Chrome 调试页面 (5173)",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}/frontend/src",
+      // 自动先启动 Vite（后台任务，见 tasks.json），就绪后打开 Chrome
+      "preLaunchTask": "vite: dev"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "全部启动: 后端 + 前端",
+      "configurations": ["Backend: Spring Boot (调试)", "Frontend: Vite Dev Server"]
+    }
+  ]
+}

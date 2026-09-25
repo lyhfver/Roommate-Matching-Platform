@@ -1,0 +1,27 @@
+{
+  // ============================================================
+  // 室友汇 · VSCode 任务配置
+  // 目前仅提供一个后台任务：vite dev（供 Chrome 调试配置的 preLaunchTask 使用）
+  // ============================================================
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "vite: dev",
+      "type": "npm",
+      "script": "dev",
+      "path": "frontend",
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "vite",
+        "pattern": {
+          "regexp": "^$"
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "VITE v",
+          "endsPattern": "ready in"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+
+.toolbar[data-v-91bef4f2] {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.pager[data-v-91bef4f2] {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}

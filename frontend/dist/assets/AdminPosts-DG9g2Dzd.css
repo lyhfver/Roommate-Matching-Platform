@@ -1,0 +1,34 @@
+
+.toolbar[data-v-7d89986e] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+.pager[data-v-7d89986e] {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+.drawer-body[data-v-7d89986e] {
+  padding: 0 4px;
+}
+.drawer-body h4[data-v-7d89986e] {
+  margin: 18px 0 10px;
+  font-size: 14px;
+}
+.tag-box[data-v-7d89986e] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.img-grid[data-v-7d89986e] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.drawer-actions[data-v-7d89986e] {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+}

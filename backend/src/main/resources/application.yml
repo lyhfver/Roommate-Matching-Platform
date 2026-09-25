@@ -1,0 +1,46 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: roommate-backend
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/roommate?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: roommate
+    password: Roommate@2026
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      timeout: 2s
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 25MB
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.nologging.NoLoggingImpl
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+
+app:
+  jwt:
+    # HS256 密钥（生产环境务必替换并通过环境变量注入）
+    secret: roommate-platform-jwt-secret-key-2026-please-change-in-prod-0123456789
+    expire-hours: 168
+  upload:
+    # 上传文件保存目录（相对 backend 运行目录）
+    path: ./uploads
+    url-prefix: /uploads
+
+logging:
+  level:
+    com.roommate: info

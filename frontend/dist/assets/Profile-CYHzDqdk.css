@@ -1,0 +1,77 @@
+
+.profile-layout[data-v-2c3cf590] {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+@media (max-width: 800px) {
+.profile-layout[data-v-2c3cf590] {
+    grid-template-columns: 1fr;
+}
+}
+.me-head[data-v-2c3cf590] {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.me-name[data-v-2c3cf590] {
+  font-size: 17px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.verified[data-v-2c3cf590] {
+  color: var(--brand);
+}
+.tag-title[data-v-2c3cf590] {
+  font-size: 13px;
+  color: var(--text-2);
+  margin-bottom: 8px;
+}
+.my-tags[data-v-2c3cf590] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-height: 24px;
+}
+.me-actions[data-v-2c3cf590] {
+  margin-top: 16px;
+  display: flex;
+  gap: 8px;
+}
+.avatar-upload[data-v-2c3cf590] {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.upload-tip[data-v-2c3cf590] {
+  font-size: 12px;
+  margin-top: 6px;
+}
+.tag-edit-intro[data-v-2c3cf590] {
+  background: var(--brand-light);
+  color: var(--brand-dark);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+.tag-group[data-v-2c3cf590] {
+  margin-bottom: 18px;
+}
+.tag-group-name[data-v-2c3cf590] {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.tag-group-body[data-v-2c3cf590] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chip--lg[data-v-2c3cf590] {
+  font-size: 13px;
+  padding: 5px 16px;
+}

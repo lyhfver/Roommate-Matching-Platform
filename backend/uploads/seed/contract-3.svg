@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1080" viewBox="0 0 800 1080">
+  <rect width="800" height="1080" fill="#f8fafc"/>
+  <rect x="40" y="40" width="720" height="1000" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="400" y="130" font-family="Microsoft YaHei, sans-serif" font-size="40" font-weight="bold" fill="#0f172a" text-anchor="middle">租赁合同关键页（样例）</text>
+  <line x1="120" y1="170" x2="680" y2="170" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="120" y="240" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#475569">甲方（出租方）：张某某 身份证号：1101**********1234</text>
+  <text x="120" y="300" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#475569">乙方（承租方）：林某某 身份证号：1101**********2345</text>
+  <text x="120" y="360" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#475569">房屋地址：北京市朝阳区十里堡北里小区12号楼3单元502</text>
+  <text x="120" y="420" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#475569">租赁期限：2026-03-01 至 2027-02-28</text>
+  <text x="120" y="480" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#475569">月租金：人民币 5600 元（大写：伍仟陆佰元整）</text>
+  <text x="120" y="540" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#475569">押金：人民币 5600 元，租赁期满无违约全额退还</text>
+  <text x="120" y="640" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#475569">第七条 合租约定：经甲方书面同意，乙方可将部分房间转租</text>
+  <text x="120" y="700" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#475569">给第三方合租，第三方须遵守本合同各项约定。</text>
+  <text x="120" y="820" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#475569">甲方签字：_____________    日期：2026-02-20</text>
+  <text x="120" y="880" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#475569">乙方签字：_____________    日期：2026-02-20</text>
+  <text x="400" y="980" font-family="Microsoft YaHei, sans-serif" font-size="20" fill="#94a3b8" text-anchor="middle">示例文件 · 仅供功能演示</text>
+</svg>

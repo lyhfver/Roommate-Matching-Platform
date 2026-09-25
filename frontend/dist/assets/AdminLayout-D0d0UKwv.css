@@ -1,0 +1,84 @@
+
+.admin-layout[data-v-ccf00fa0] {
+  display: flex;
+  min-height: 100vh;
+}
+.admin-side[data-v-ccf00fa0] {
+  width: 200px;
+  background: #0f172a;
+  color: #cbd5e1;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+}
+.admin-logo[data-v-ccf00fa0] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 18px 20px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+}
+.admin-logo img[data-v-ccf00fa0] {
+  width: 26px;
+  height: 26px;
+}
+.admin-nav[data-v-ccf00fa0] {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 12px;
+  gap: 4px;
+}
+.nav-link[data-v-ccf00fa0] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: #cbd5e1;
+  font-size: 14px;
+  transition: all 0.15s;
+}
+.nav-link[data-v-ccf00fa0]:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+.nav-link.router-link-active[data-v-ccf00fa0] {
+  background: var(--brand);
+  color: #fff;
+  font-weight: 600;
+}
+.admin-main[data-v-ccf00fa0] {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.admin-topbar[data-v-ccf00fa0] {
+  height: 56px;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+.admin-title[data-v-ccf00fa0] {
+  font-size: 16px;
+  font-weight: 700;
+}
+.admin-user[data-v-ccf00fa0] {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.admin-nickname[data-v-ccf00fa0] {
+  font-size: 14px;
+  color: var(--text-2);
+}
+.admin-content[data-v-ccf00fa0] {
+  flex: 1;
+  padding: 20px 24px;
+  overflow-y: auto;
+}

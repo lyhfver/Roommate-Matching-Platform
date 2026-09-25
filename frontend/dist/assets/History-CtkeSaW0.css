@@ -1,0 +1,22 @@
+
+.grid[data-v-40997be6] {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  min-height: 200px;
+}
+@media (max-width: 900px) {
+.grid[data-v-40997be6] {
+    grid-template-columns: repeat(2, 1fr);
+}
+}
+@media (max-width: 600px) {
+.grid[data-v-40997be6] {
+    grid-template-columns: 1fr;
+}
+}
+.pager[data-v-40997be6] {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}

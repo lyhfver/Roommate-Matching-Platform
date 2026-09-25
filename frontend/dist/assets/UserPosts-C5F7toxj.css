@@ -1,0 +1,31 @@
+
+.user-title[data-v-7dd3bc0b] {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.title-sub[data-v-7dd3bc0b] {
+  font-size: 13px;
+  font-weight: 400;
+}
+.grid[data-v-7dd3bc0b] {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  min-height: 200px;
+}
+@media (max-width: 900px) {
+.grid[data-v-7dd3bc0b] {
+    grid-template-columns: repeat(2, 1fr);
+}
+}
+@media (max-width: 600px) {
+.grid[data-v-7dd3bc0b] {
+    grid-template-columns: 1fr;
+}
+}
+.pager[data-v-7dd3bc0b] {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}

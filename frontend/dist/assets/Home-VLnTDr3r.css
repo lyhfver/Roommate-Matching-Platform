@@ -1,0 +1,83 @@
+
+.filter[data-v-3c653570] {
+  padding: 16px 20px 8px;
+  margin-bottom: 16px;
+}
+.filter-row[data-v-3c653570] {
+  display: flex;
+  align-items: flex-start;
+  /* 内容超宽时换行而非溢出（第一行筛选项较多，窄窗口下避免挤出卡片边框） */
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.filter-label[data-v-3c653570] {
+  width: 60px;
+  flex-shrink: 0;
+  color: var(--text-2);
+  font-size: 13px;
+  line-height: 32px;
+  font-weight: 500;
+}
+.filter-body[data-v-3c653570] {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  flex: 1;
+  /* 允许收缩，配合 .fill 控件宽度 100%，保证四组始终均分在同一行 */
+  min-width: 0;
+}
+
+/* 第一行筛选项：占满所在列，四列均分容器宽度，任何窗口大小都保持同一行 */
+.filter-body .fill[data-v-3c653570] {
+  width: 100%;
+}
+.tag-row[data-v-3c653570] {
+  align-items: flex-start;
+}
+.tag-row .filter-label[data-v-3c653570] {
+  line-height: 24px;
+}
+.clear-tags[data-v-3c653570] {
+  font-size: 12px;
+  color: var(--brand);
+  cursor: pointer;
+  margin-left: 4px;
+}
+.sort-tip[data-v-3c653570] {
+  font-size: 12px;
+  margin-left: 8px;
+}
+.result-bar[data-v-3c653570] {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--text-2);
+  margin-bottom: 12px;
+}
+.result-bar b[data-v-3c653570] {
+  color: var(--brand-dark);
+}
+.post-grid[data-v-3c653570] {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  min-height: 200px;
+}
+@media (max-width: 900px) {
+.post-grid[data-v-3c653570] {
+    grid-template-columns: repeat(2, 1fr);
+}
+}
+@media (max-width: 600px) {
+.post-grid[data-v-3c653570] {
+    grid-template-columns: 1fr;
+}
+}
+.pager[data-v-3c653570] {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
