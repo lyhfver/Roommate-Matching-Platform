@@ -22,7 +22,7 @@ public class PostExpireTask {
     private final PostMapper postMapper;
 
     /** 每小时执行一次 */
-    @Scheduled(cron = "0 0 * * * *")
+    @Scheduled(cron = "0 0 0 * * *")
     public void expirePosts() {
         int updated = postMapper.update(null, new LambdaUpdateWrapper<Post>()
                 .eq(Post::getStatus, PostStatus.ACTIVE)
